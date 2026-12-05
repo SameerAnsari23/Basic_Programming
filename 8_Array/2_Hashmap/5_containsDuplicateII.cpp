@@ -25,6 +25,8 @@ bool containsDupOptimal(vector<int>& nums, int k) {
     unordered_map<int, int>mp;
 
     for (int i = 0; i < n; i++) {      // O(n)
+
+        // Lookup
         if ((mp.find(nums[i]) != mp.end()) && (abs(i-mp[nums[i]]) <= k)) {
             return true;
         } 
@@ -34,7 +36,7 @@ bool containsDupOptimal(vector<int>& nums, int k) {
 
     return false;
 }
-
+// T.C - O(n)     S.C- O(n)
 
 int main() {
     vector<int> arr = {1, 0, 1, 1};
